@@ -124,7 +124,7 @@ function ConsultationForm({ compact = false, onSuccess, showToast }) {
 
         <label className="field">
           <span>Service Required</span>
-          <select name="service" value={formValues.service} onChange={handleChange} required>
+          <select name="service" value={formValues.service} onChange={handleChange}>
             <option value="">Select service</option>
             {services.map((service) => (
               <option key={service.value} value={service.value}>
@@ -136,7 +136,7 @@ function ConsultationForm({ compact = false, onSuccess, showToast }) {
 
         <label className="field">
           <span>Budget Range</span>
-          <select name="budget" value={formValues.budget} onChange={handleChange} required>
+          <select name="budget" value={formValues.budget} onChange={handleChange}>
             <option value="">Select budget</option>
             {budgets.map((budget) => (
               <option key={budget.value} value={budget.value}>
@@ -154,7 +154,6 @@ function ConsultationForm({ compact = false, onSuccess, showToast }) {
             placeholder="Tell us a bit about your room, goals, timeline, or ideas."
             value={formValues.message}
             onChange={handleChange}
-            required
           />
         </label>
       </div>

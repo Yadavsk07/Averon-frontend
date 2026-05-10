@@ -188,22 +188,22 @@ export const processSteps = [
 
 export const testimonials = [
   {
-    name: "Ananya Sharma",
-    city: "Bangalore",
+    name: "Priya Sinha",
+    city: "Bistupur, Jamshedpur",
     quote:
-      "Averon Luxe brought structure to the whole process. The result felt polished, personal, and much calmer than managing a renovation on our own."
+      "Averon Luxe understood our apartment layout in Bistupur and made the storage feel effortless. The finished home looks polished without losing warmth."
   },
   {
-    name: "Rahul Verma",
-    city: "Mumbai",
+    name: "Amit Kumar",
+    city: "Sakchi, Jamshedpur",
     quote:
-      "The team balanced storage, aesthetics, and budget really well. Our kitchen now feels larger and far more useful every single day."
+      "Our modular kitchen in Sakchi feels brighter, cleaner, and much easier to use. The team balanced finish, budget, and daily practicality very well."
   },
   {
-    name: "Meera Joseph",
-    city: "Hyderabad",
+    name: "Neha Agarwal",
+    city: "Kadma, Jamshedpur",
     quote:
-      "We loved the bedroom concepts and how responsive the designers were during revisions. The final details made a huge difference."
+      "The bedroom and wardrobe designs were tailored to our Kadma home perfectly. Revisions were handled quickly, and the final detailing made a big difference."
   }
 ];
 
